@@ -1,6 +1,6 @@
 # Оценка сложности UI приложения
 
-## Оценка сложности разрабатываемого приложения
+## Оценка сложности разработанного приложения
 
 ### Таблица суммарного количества действий по вариантам использования
 
@@ -19,11 +19,15 @@
 | :--: | :---------: | :---------: | :---: |
 | 5    | 0           | 2           | 7     |
 
+![notes 1](https://github.com/moevm/adfmp1h21-notes/blob/main/wiki_resources/notes-pictures/notes-1.png)
+
 2. **Удалить заметку**
 
 | Клик | Долгий клик | Ввод текста | Всего |
 | :--: | :---------: | :---------: | :---: |
 | 2    | 1           | 0           | 3     |
+
+![notes 2](https://github.com/moevm/adfmp1h21-notes/blob/main/wiki_resources/notes-pictures/notes-2.png)
 
 3. **Редактировать заметку**
 
@@ -31,11 +35,15 @@
 | :--: | :---------: | :---------: | :---: |
 | 4    | 1           | 2           | 7     |
 
+![notes 3](https://github.com/moevm/adfmp1h21-notes/blob/main/wiki_resources/notes-pictures/notes-3.png)
+
 4. **Добавить перечень с одним элементом**
 
 | Клик | Долгий клик | Ввод текста | Всего |
 | :--: | :---------: | :---------: | :---: |
 | 5    | 0           | 2           | 7     |
+
+![notes 4](https://github.com/moevm/adfmp1h21-notes/blob/main/wiki_resources/notes-pictures/notes-4.png)
 
 5. **Добавление элемента в перечень**
 
@@ -43,11 +51,15 @@
 | :--: | :---------: | :---------: | :---: |
 | 2    | 0           | 1           | 3     |
 
+![notes 5](https://github.com/moevm/adfmp1h21-notes/blob/main/wiki_resources/notes-pictures/notes-5.png)
+
 6. **Редактирование элемента перечня**
 
 | Клик | Долгий клик | Ввод текста | Всего |
 | :--: | :---------: | :---------: | :---: |
 | 5    | 0           | 1           | 6     |
+
+![notes 6](https://github.com/moevm/adfmp1h21-notes/blob/main/wiki_resources/notes-pictures/notes-6.png)
 
 7. **Удаление элемента перечня**
 
@@ -55,11 +67,15 @@
 | :--: | :---------: | :---------: | :---: |
 | 4    | 0           | 0           | 4     |
 
+![notes 7](https://github.com/moevm/adfmp1h21-notes/blob/main/wiki_resources/notes-pictures/notes-7.png)
+
 8. **Редактирование названия перечня**
 
 | Клик | Долгий клик | Ввод текста | Всего |
 | :--: | :---------: | :---------: | :---: |
 | 4    | 0           | 1           | 5     |
+
+![notes 8](https://github.com/moevm/adfmp1h21-notes/blob/main/wiki_resources/notes-pictures/notes-8.png)
 
 9. **Удаление перечня**
 
@@ -67,16 +83,21 @@
 | :--: | :---------: | :---------: | :---: |
 | 2    | 1           | 0           | 3     |
 
+![notes 9](https://github.com/moevm/adfmp1h21-notes/blob/main/wiki_resources/notes-pictures/notes-9.png)
 
 ### Возможные варианты улучшения
 
 1. Удаление элементов в перечне можно совершать при помощи их свайпов влево/вправо.
 
+![notes remake 1](https://github.com/moevm/adfmp1h21-notes/blob/main/wiki_resources/notes-pictures/notes-remake-1.png)
+
 2. При удалении перечня вместо показа опций из одного варианта "Удалить" по долгому клику можно непосредственно назначить долгий клик на удаление перечня. 
+
+![notes remake 2](https://github.com/moevm/adfmp1h21-notes/blob/main/wiki_resources/notes-pictures/notes-remake-2.png)
 
 ## Оценка сложности ближайшего аналога приложения
 
-Ближайший аналог разрабатываемого приложения - приложение [BlackNote](https://play.google.com/store/apps/details?id=notepad.note.notas.notes.notizen&hl=ru&gl=US).
+Ближайший аналог разработанного приложения - приложение [BlackNote](https://play.google.com/store/apps/details?id=notepad.note.notas.notes.notizen&hl=ru&gl=US).
 
 ### Таблица суммарного количества действий по вариантам использования
 
